@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.truvideo.image.TruvideoImage-release-60:/mipmap-anydpi-v26/ic_launcher_round.xml",
+        "source": "com.truvideo.image.TruvideoImage-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.truvideo.image.TruvideoImage-release-60:/mipmap-anydpi-v26/ic_launcher.xml",
+        "source": "com.truvideo.image.TruvideoImage-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

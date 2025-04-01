@@ -1,0 +1,9 @@
+
+TruVideoImageAndroidBinding/bin
+TruVideoImageAndroidBinding/obj
+#TruVideoImageAndroid/TruvideoCore/bin
+#TruVideoImageAndroid/TruvideoCore/.gradle/
+#TruVideoImageAndroid/TruvideoCore/build/
+#TruVideoImageAndroid/TruvideoCore/.idea/
+#TruVideoImageAndroid/TruvideoCore/.iml
+#TruVideoImageAndroid/TruvideoCore/local.properties

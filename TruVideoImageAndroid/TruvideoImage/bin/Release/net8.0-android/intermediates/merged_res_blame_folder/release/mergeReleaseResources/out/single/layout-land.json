@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-land/mtrl_picker_header_dialog.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/layout-land/mtrl_picker_header_dialog.xml"
+    },
+    {
+        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-land/material_clock_period_toggle_land.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/layout-land/material_clock_period_toggle_land.xml"
+    },
+    {
+        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-land/material_timepicker.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/layout-land/material_timepicker.xml"
+    }
+]
