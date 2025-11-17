@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <Version>0.0.3</Version>
+        <Version>1.0.0</Version>
         <TargetFramework>net9.0-android</TargetFramework>
         <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
         <Nullable>enable</Nullable>
@@ -25,10 +25,10 @@
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="$(MauiVersion)"/>
     </ItemGroup>
 
-    <!--    Image Module Jar/aar-->
-
+    <!-- Android AAR/JAR references -->
     <ItemGroup Condition="$(TargetFramework.Contains('android'))">
-        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\truvideo-sdk-android-image-76.2.5.aar">
+        <!-- TruVideo Image SDK AAR -->
+        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\truvideo-sdk-android-image-78.1.1.aar">
             <Bind>false</Bind>
             <Visible>false</Visible>
         </AndroidLibrary>

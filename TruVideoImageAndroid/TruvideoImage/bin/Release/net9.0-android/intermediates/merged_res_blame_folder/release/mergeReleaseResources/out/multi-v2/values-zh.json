@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-58:/values-zh/values-zh.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-59:/values-zh/values-zh.xml",
             "map": [
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0cc9a2f2df86b55cca3abe39334743f1/transformed/android-image-cropper-4.5.0/res/values-zh/values-zh.xml",
@@ -16,7 +16,7 @@
             ]
         },
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-release-60:/values-zh/values-zh.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-release-61:/values-zh/values-zh.xml",
             "map": [
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0cc9a2f2df86b55cca3abe39334743f1/transformed/android-image-cropper-4.5.0/res/values-zh/values-zh.xml",

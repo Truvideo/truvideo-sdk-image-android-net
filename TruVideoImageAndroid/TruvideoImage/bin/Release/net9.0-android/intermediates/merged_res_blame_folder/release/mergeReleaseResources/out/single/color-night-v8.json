@@ -1,14 +1,14 @@
 [
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/color-night-v8/material_timepicker_button_stroke.xml",
-        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/color-night-v8/material_timepicker_button_stroke.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/color-night-v8/material_timepicker_clockface.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-31:/color-night-v8/material_timepicker_clockface.xml"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/color-night-v8/material_timepicker_modebutton_tint.xml",
-        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/color-night-v8/material_timepicker_modebutton_tint.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/color-night-v8/material_timepicker_button_stroke.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-31:/color-night-v8/material_timepicker_button_stroke.xml"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/color-night-v8/material_timepicker_clockface.xml",
-        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-27:/color-night-v8/material_timepicker_clockface.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/color-night-v8/material_timepicker_modebutton_tint.xml",
+        "source": "com.truvideo.image.TruvideoImage-material-1.12.0-31:/color-night-v8/material_timepicker_modebutton_tint.xml"
     }
 ]

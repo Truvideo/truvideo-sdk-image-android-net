@@ -1,10 +1,10 @@
 [
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/mipmap-xxxhdpi-v4/ic_launcher_round.webp",
-        "source": "com.truvideo.image.TruvideoImage-main-61:/mipmap-xxxhdpi/ic_launcher_round.webp"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/mipmap-xxxhdpi-v4/ic_launcher.webp",
+        "source": "com.truvideo.image.TruvideoImage-main-62:/mipmap-xxxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/mipmap-xxxhdpi-v4/ic_launcher.webp",
-        "source": "com.truvideo.image.TruvideoImage-main-61:/mipmap-xxxhdpi/ic_launcher.webp"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/mipmap-xxxhdpi-v4/ic_launcher_round.webp",
+        "source": "com.truvideo.image.TruvideoImage-main-62:/mipmap-xxxhdpi/ic_launcher_round.webp"
     }
 ]

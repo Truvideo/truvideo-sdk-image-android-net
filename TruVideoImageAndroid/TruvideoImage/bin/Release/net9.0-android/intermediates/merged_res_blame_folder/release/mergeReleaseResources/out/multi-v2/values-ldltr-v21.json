@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-release-60:/values-ldltr-v21/values-ldltr-v21.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-release-61:/values-ldltr-v21/values-ldltr-v21.xml",
             "map": [
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4e936ebaf114d71e69cbf86631d4b64d/transformed/appcompat-1.7.0/res/values-ldltr-v21/values-ldltr-v21.xml",
@@ -16,7 +16,7 @@
             ]
         },
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-58:/values-ldltr-v21/values-ldltr-v21.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-59:/values-ldltr-v21/values-ldltr-v21.xml",
             "map": [
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4e936ebaf114d71e69cbf86631d4b64d/transformed/appcompat-1.7.0/res/values-ldltr-v21/values-ldltr-v21.xml",

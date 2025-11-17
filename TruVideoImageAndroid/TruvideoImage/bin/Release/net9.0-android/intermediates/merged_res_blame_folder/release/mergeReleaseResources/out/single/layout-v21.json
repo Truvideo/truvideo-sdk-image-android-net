@@ -1,18 +1,18 @@
 [
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-v21/notification_template_icon_group.xml",
-        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-39:/layout-v21/notification_template_icon_group.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/layout-v21/notification_action.xml",
+        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-44:/layout-v21/notification_action.xml"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-v21/notification_template_custom_big.xml",
-        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-39:/layout-v21/notification_template_custom_big.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/layout-v21/notification_template_icon_group.xml",
+        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-44:/layout-v21/notification_template_icon_group.xml"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-v21/notification_action_tombstone.xml",
-        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-39:/layout-v21/notification_action_tombstone.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/layout-v21/notification_action_tombstone.xml",
+        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-44:/layout-v21/notification_action_tombstone.xml"
     },
     {
-        "merged": "com.truvideo.image.TruvideoImage-release-60:/layout-v21/notification_action.xml",
-        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-39:/layout-v21/notification_action.xml"
+        "merged": "com.truvideo.image.TruvideoImage-release-61:/layout-v21/notification_template_custom_big.xml",
+        "source": "com.truvideo.image.TruvideoImage-core-1.15.0-44:/layout-v21/notification_template_custom_big.xml"
     }
 ]
