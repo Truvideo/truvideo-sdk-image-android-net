@@ -5,10 +5,12 @@ import android.content.Intent
 import android.graphics.Bitmap
 import android.util.Log
 import androidx.startup.AppInitializer
+import com.google.gson.Gson
 import com.truvideo.sdk.image.TruvideoSdkImage
 import com.truvideo.sdk.image.TruvideoSdkImageInitializer
 import com.truvideo.sdk.image.interfaces.TruvideoSdkImageCallback
 import com.truvideo.sdk.image.model.TruvideoSdkImageCropInformation
+import com.truvideo.sdk.image.model.TruvideoSdkImageInformation
 import com.truvideo.sdk.image.model.TruvideoSdkImageOutputFormat
 import com.truvideo.sdk.image.model.TruvideoSdkImageRotation
 import kotlinx.coroutines.CoroutineScope
@@ -16,6 +18,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import truvideo.sdk.common.exceptions.TruvideoSdkException
 import java.io.File
+import kotlin.onSuccess
 
 
 class DotnetTruvideoImage {
@@ -47,6 +50,36 @@ class DotnetTruvideoImage {
             var outputPath = File("${context.filesDir}/${name}").path
             imageCallback.onSuccess(outputPath)
         }
+
+
+        @JvmStatic
+        fun getImageInfo(
+            context: Context,
+            imagePath: String,
+            callback: ImageCallback
+        ) {
+            mainCallback = callback
+
+            CoroutineScope(Dispatchers.Main).launch {
+                TruvideoSdkImage.getInfo(
+                    imagePath = imagePath,
+                    callback = object :
+                        TruvideoSdkImageCallback<TruvideoSdkImageInformation> {
+
+                        override fun onComplete(result: TruvideoSdkImageInformation) {
+                            val gson = Gson()
+                            val jsonResult = gson.toJson(result)
+                            callback.onSuccess(jsonResult)
+                        }
+
+                        override fun onError(exception: TruvideoSdkException) {
+                            callback.onFailure(exception.toString())
+                        }
+                    }
+                )
+            }
+        }
+
 
         @JvmStatic
         fun editImage(
@@ -186,5 +219,7 @@ class DotnetTruvideoImage {
 
 
     }
+
+
 
 }

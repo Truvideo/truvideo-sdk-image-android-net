@@ -4,7 +4,7 @@
             "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-59:/values-night-v8/values-night-v8.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/76cd1f0b8f47528661eab90725a2b119/transformed/material-1.12.0/res/values-night-v8/values-night-v8.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f3247f65c2b0f83f793c3b5a3ea20e5d/transformed/material-1.12.0/res/values-night-v8/values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -40,7 +40,7 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4e936ebaf114d71e69cbf86631d4b64d/transformed/appcompat-1.7.0/res/values-night-v8/values-night-v8.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4df220c627d0595a35dc3ff2896d011f/transformed/appcompat-1.7.0/res/values-night-v8/values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -62,7 +62,7 @@
             "outputFile": "com.truvideo.image.TruvideoImage-release-61:/values-night-v8/values-night-v8.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/76cd1f0b8f47528661eab90725a2b119/transformed/material-1.12.0/res/values-night-v8/values-night-v8.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f3247f65c2b0f83f793c3b5a3ea20e5d/transformed/material-1.12.0/res/values-night-v8/values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -98,7 +98,7 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4e936ebaf114d71e69cbf86631d4b64d/transformed/appcompat-1.7.0/res/values-night-v8/values-night-v8.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4df220c627d0595a35dc3ff2896d011f/transformed/appcompat-1.7.0/res/values-night-v8/values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

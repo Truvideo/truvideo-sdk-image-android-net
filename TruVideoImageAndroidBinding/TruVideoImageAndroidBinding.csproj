@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <Version>1.0.0</Version>
+        <Version>1.0.0-beta.1</Version>
         <TargetFramework>net10.0-android</TargetFramework>
         <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
         <Nullable>enable</Nullable>
@@ -8,6 +8,7 @@
         <IsBindingProject>true</IsBindingProject>
         <RepositoryUrl>https://github.com/Truvideo/truvideo-sdk-image-android-net</RepositoryUrl>
         <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">24.0</SupportedOSPlatformVersion>
+        <MauiVersion>10.0.10</MauiVersion>
     </PropertyGroup>
 
     <ItemGroup>
@@ -20,15 +21,15 @@
         </NLIGradleProjectReference>
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.0" />
-        <PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="10.0.0" />
+        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)"/>
+        <PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="$(MauiVersion)"/>
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0"/>
     </ItemGroup>
 
     <!-- Android AAR/JAR references -->
     <ItemGroup Condition="$(TargetFramework.Contains('android'))">
         <!-- TruVideo Image SDK AAR -->
-        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\truvideo-sdk-android-image-78.1.1.aar">
+        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\truvideo-sdk-android-image-79.1.2.aar">
             <Bind>false</Bind>
             <Visible>false</Visible>
         </AndroidLibrary>

@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Deila með"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Deila með <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Minnka"</string>
+    <string msgid="389117264260014992" name="autofill">"Sjálfvirk útfylling"</string>
     <string name="bottomsheet_action_collapse">Minnka blað neðst</string>
     <string name="bottomsheet_action_expand">Stækka blað neðst</string>
     <string name="bottomsheet_action_expand_halfway">Stækka til hálfs</string>
@@ -48,12 +49,18 @@
     <string name="clear_text_end_icon_content_description">Hreinsa texta</string>
     <string msgid="406453423630273620" name="close_drawer">"Loka yfirlitsvalmynd"</string>
     <string msgid="7573152094250666567" name="close_sheet">"Loka blaði"</string>
+    <string name="crop_image_menu_crop">Klippa</string>
     <string msgid="8038256446254964252" name="default_error_message">"Ógildur innsláttur"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"Sprettigluggi"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"Fellivalmynd"</string>
     <string name="error_a11y_label">Villa: Ógilt</string>
     <string name="error_icon_content_description">Villa</string>
     <string name="exposed_dropdown_menu_content_description">Sýna fellivalmynd</string>
+    <string name="ic_flip_24">Snúa við</string>
+    <string name="ic_flip_24_horizontally">Snúa við lárétt</string>
+    <string name="ic_flip_24_vertically">Snúa við lóðrétt</string>
+    <string name="ic_rotate_left_24">Snúa rangsælis</string>
+    <string name="ic_rotate_right_24">Snúa</string>
     <string name="icon_content_description">Gluggatákn</string>
     <string msgid="6827826412747255547" name="in_progress">"Í vinnslu"</string>
     <string msgid="7933458017204019916" name="indeterminate">"Hakað við að hluta til"</string>
@@ -98,10 +105,15 @@
     <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Minnkað"</string>
     <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Stækkað"</string>
     <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Velja eða afvelja fellivalmynd"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Minnka tækjastiku"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Stækka tækjastiku"</string>
     <string msgid="6152806324422087846" name="m3c_search_bar_search">"Leit"</string>
     <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Hunsa"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Viðvörun"</string>
     <string msgid="7655536806087401899" name="m3c_suggestions_available">"Tillögur hér fyrir neðan"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Sláðu inn tíma"</string>
     <string msgid="2786685010796619560" name="m3c_time_picker_am">"fh"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Veldu tíma"</string>
     <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Klukkustund"</string>
     <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d klst."</string>
     <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Velja klst."</string>
@@ -113,8 +125,12 @@
     <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"fyrir mínútur"</string>
     <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Velja f.h. eða e.h."</string>
     <string msgid="6616362054113087709" name="m3c_time_picker_pm">"eh"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Skiptu yfir í textainnslátt til að slá inn tíma"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Skiptu yfir í klukkustillingu til að slá inn tíma"</string>
     <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Sýna ábendingu"</string>
     <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Ábending"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Loka stiku"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Yfirlitsstika"</string>
     <string name="material_clock_toggle_content_description">Velja f.h. eða e.h.</string>
     <string name="material_hour_24h_suffix">%1$s klst.</string>
     <string name="material_hour_selection">Velja tíma</string>
@@ -176,6 +192,9 @@
     <string msgid="542007171693138492" name="navigation_menu">"Yfirlitsvalmynd"</string>
     <string msgid="6610465462668679431" name="not_selected">"Ekki valið"</string>
     <string name="password_toggle_content_description">Sýna aðgangsorð</string>
+    <string name="pick_image_camera">Myndavél</string>
+    <string name="pick_image_chooser_title">Veldu mynd</string>
+    <string name="pick_image_gallery">Myndasafn</string>
     <string msgid="5941395253238309765" name="range_end">"Lok sviðs"</string>
     <string msgid="7097486360902471446" name="range_start">"Upphaf sviðs"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"Leit"</string>
@@ -183,6 +202,7 @@
     <string name="searchview_navigation_content_description">Til baka</string>
     <string msgid="6043586758067023" name="selected">"Valið"</string>
     <string name="side_sheet_accessibility_pane_title">Hliðarblað</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Viðvörun"</string>
     <string msgid="4139871816613051306" name="state_empty">"Autt"</string>
     <string msgid="5834637030682409883" name="state_off">"Slökkt"</string>
     <string msgid="1490883874751719580" name="state_on">"Kveikt"</string>

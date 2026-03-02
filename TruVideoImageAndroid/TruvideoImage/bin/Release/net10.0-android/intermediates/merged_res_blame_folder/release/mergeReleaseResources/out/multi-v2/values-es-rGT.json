@@ -4,7 +4,7 @@
             "outputFile": "com.truvideo.image.TruvideoImage-release-61:/values-es-rGT/values-es-rGT.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0cc9a2f2df86b55cca3abe39334743f1/transformed/android-image-cropper-4.5.0/res/values-es-rGT/values-es-rGT.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/487d21bc0729f2e68645829ee24c0c07/transformed/android-image-cropper-4.6.0/res/values-es-rGT/values-es-rGT.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10",
                         "startColumns": "4,4,4,4,4,4,4,4,4",
@@ -19,7 +19,7 @@
             "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-59:/values-es-rGT/values-es-rGT.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0cc9a2f2df86b55cca3abe39334743f1/transformed/android-image-cropper-4.5.0/res/values-es-rGT/values-es-rGT.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/487d21bc0729f2e68645829ee24c0c07/transformed/android-image-cropper-4.6.0/res/values-es-rGT/values-es-rGT.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10",
                         "startColumns": "4,4,4,4,4,4,4,4,4",
