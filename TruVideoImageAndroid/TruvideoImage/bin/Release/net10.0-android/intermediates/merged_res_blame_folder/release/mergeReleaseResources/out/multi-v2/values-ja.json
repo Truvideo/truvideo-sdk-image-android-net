@@ -1,25 +1,8 @@
 {
     "logs": [
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-59:/values-ja/values-ja.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-54:/values-ja/values-ja.xml",
             "map": [
-                {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/487d21bc0729f2e68645829ee24c0c07/transformed/android-image-cropper-4.6.0/res/values-ja/values-ja.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,109,151,208,263,313,364,413,472",
-                        "endColumns": "53,41,56,54,49,50,48,58,51",
-                        "endOffsets": "104,146,203,258,308,359,408,467,519"
-                    },
-                    "to": {
-                        "startLines": "51,58,59,60,61,62,194,195,196",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "4421,4944,4986,5043,5098,5148,16413,16462,16521",
-                        "endColumns": "53,41,56,54,49,50,48,58,51",
-                        "endOffsets": "4470,4981,5038,5093,5143,5194,16457,16516,16568"
-                    }
-                },
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4df220c627d0595a35dc3ff2896d011f/transformed/appcompat-1.7.0/res/values-ja/values-ja.xml",
                     "from": {
@@ -35,6 +18,23 @@
                         "startOffsets": "303,400,493,598,680,778,886,964,1039,1130,1223,1318,1412,1512,1605,1700,1794,1885,1976,2054,2156,2254,2349,2452,2548,2644,2792,16723",
                         "endColumns": "96,92,104,81,97,107,77,74,90,92,94,93,99,92,94,93,90,90,77,101,97,94,102,95,95,147,96,78",
                         "endOffsets": "395,488,593,675,773,881,959,1034,1125,1218,1313,1407,1507,1600,1695,1789,1880,1971,2049,2151,2249,2344,2447,2543,2639,2787,2884,16797"
+                    }
+                },
+                {
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/6161ac28e86d49a11dbc76cf775150ab/transformed/android-image-cropper-4.7.0/res/values-ja/values-ja.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,109,151,208,263,313,364,413,472",
+                        "endColumns": "53,41,56,54,49,50,48,58,51",
+                        "endOffsets": "104,146,203,258,308,359,408,467,519"
+                    },
+                    "to": {
+                        "startLines": "51,58,59,60,61,62,194,195,196",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "4421,4944,4986,5043,5098,5148,16413,16462,16521",
+                        "endColumns": "53,41,56,54,49,50,48,58,51",
+                        "endOffsets": "4470,4981,5038,5093,5143,5194,16457,16516,16568"
                     }
                 },
                 {
@@ -57,7 +57,7 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0e17c8c55a7c891e16547efe5f90ba9d/transformed/ui-release/res/values-ja/values-ja.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/6d97ccb21d9b04a955d03b8a3b25c6cc/transformed/ui-release/res/values-ja/values-ja.xml",
                     "from": {
                         "startLines": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -91,23 +91,6 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/2d0b144d3fb0a8252b79493bd2e47449/transformed/core-1.15.0/res/values-ja/values-ja.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,147,247,341,437,530,623,724",
-                        "endColumns": "91,99,93,95,92,92,100,100",
-                        "endOffsets": "142,242,336,432,525,618,719,820"
-                    },
-                    "to": {
-                        "startLines": "39,40,41,42,43,44,45,208",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "3323,3415,3515,3609,3705,3798,3891,17391",
-                        "endColumns": "91,99,93,95,92,92,100,100",
-                        "endOffsets": "3410,3510,3604,3700,3793,3886,3987,17487"
-                    }
-                },
-                {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/1169b0aed97f13781230e24f9869787b/transformed/foundation-release/res/values-ja/values-ja.xml",
                     "from": {
                         "startLines": "2,3,4",
@@ -122,30 +105,30 @@
                         "startOffsets": "2889,17750,17835",
                         "endColumns": "70,84,81",
                         "endOffsets": "2955,17830,17912"
+                    }
+                },
+                {
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/ed6b95972f32a0134c25aee24e2395eb/transformed/core-1.18.0/res/values-ja/values-ja.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,147,247,341,437,530,623,724",
+                        "endColumns": "91,99,93,95,92,92,100,100",
+                        "endOffsets": "142,242,336,432,525,618,719,820"
+                    },
+                    "to": {
+                        "startLines": "39,40,41,42,43,44,45,208",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "3323,3415,3515,3609,3705,3798,3891,17391",
+                        "endColumns": "91,99,93,95,92,92,100,100",
+                        "endOffsets": "3410,3510,3604,3700,3793,3886,3987,17487"
                     }
                 }
             ]
         },
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-release-61:/values-ja/values-ja.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-release-56:/values-ja/values-ja.xml",
             "map": [
-                {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/487d21bc0729f2e68645829ee24c0c07/transformed/android-image-cropper-4.6.0/res/values-ja/values-ja.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,109,151,208,263,313,364,413,472",
-                        "endColumns": "53,41,56,54,49,50,48,58,51",
-                        "endOffsets": "104,146,203,258,308,359,408,467,519"
-                    },
-                    "to": {
-                        "startLines": "51,58,59,60,61,62,194,195,196",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "4421,4944,4986,5043,5098,5148,16413,16462,16521",
-                        "endColumns": "53,41,56,54,49,50,48,58,51",
-                        "endOffsets": "4470,4981,5038,5093,5143,5194,16457,16516,16568"
-                    }
-                },
                 {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/4df220c627d0595a35dc3ff2896d011f/transformed/appcompat-1.7.0/res/values-ja/values-ja.xml",
                     "from": {
@@ -161,6 +144,23 @@
                         "startOffsets": "303,400,493,598,680,778,886,964,1039,1130,1223,1318,1412,1512,1605,1700,1794,1885,1976,2054,2156,2254,2349,2452,2548,2644,2792,16723",
                         "endColumns": "96,92,104,81,97,107,77,74,90,92,94,93,99,92,94,93,90,90,77,101,97,94,102,95,95,147,96,78",
                         "endOffsets": "395,488,593,675,773,881,959,1034,1125,1218,1313,1407,1507,1600,1695,1789,1880,1971,2049,2151,2249,2344,2447,2543,2639,2787,2884,16797"
+                    }
+                },
+                {
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/6161ac28e86d49a11dbc76cf775150ab/transformed/android-image-cropper-4.7.0/res/values-ja/values-ja.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,109,151,208,263,313,364,413,472",
+                        "endColumns": "53,41,56,54,49,50,48,58,51",
+                        "endOffsets": "104,146,203,258,308,359,408,467,519"
+                    },
+                    "to": {
+                        "startLines": "51,58,59,60,61,62,194,195,196",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "4421,4944,4986,5043,5098,5148,16413,16462,16521",
+                        "endColumns": "53,41,56,54,49,50,48,58,51",
+                        "endOffsets": "4470,4981,5038,5093,5143,5194,16457,16516,16568"
                     }
                 },
                 {
@@ -183,7 +183,7 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/0e17c8c55a7c891e16547efe5f90ba9d/transformed/ui-release/res/values-ja/values-ja.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/6d97ccb21d9b04a955d03b8a3b25c6cc/transformed/ui-release/res/values-ja/values-ja.xml",
                     "from": {
                         "startLines": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -217,23 +217,6 @@
                     }
                 },
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/2d0b144d3fb0a8252b79493bd2e47449/transformed/core-1.15.0/res/values-ja/values-ja.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,147,247,341,437,530,623,724",
-                        "endColumns": "91,99,93,95,92,92,100,100",
-                        "endOffsets": "142,242,336,432,525,618,719,820"
-                    },
-                    "to": {
-                        "startLines": "39,40,41,42,43,44,45,208",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "3323,3415,3515,3609,3705,3798,3891,17391",
-                        "endColumns": "91,99,93,95,92,92,100,100",
-                        "endOffsets": "3410,3510,3604,3700,3793,3886,3987,17487"
-                    }
-                },
-                {
                     "source": "/Users/apple/.gradle/caches/8.10.2/transforms/1169b0aed97f13781230e24f9869787b/transformed/foundation-release/res/values-ja/values-ja.xml",
                     "from": {
                         "startLines": "2,3,4",
@@ -248,6 +231,23 @@
                         "startOffsets": "2889,17750,17835",
                         "endColumns": "70,84,81",
                         "endOffsets": "2955,17830,17912"
+                    }
+                },
+                {
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/ed6b95972f32a0134c25aee24e2395eb/transformed/core-1.18.0/res/values-ja/values-ja.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,147,247,341,437,530,623,724",
+                        "endColumns": "91,99,93,95,92,92,100,100",
+                        "endOffsets": "142,242,336,432,525,618,719,820"
+                    },
+                    "to": {
+                        "startLines": "39,40,41,42,43,44,45,208",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "3323,3415,3515,3609,3705,3798,3891,17391",
+                        "endColumns": "91,99,93,95,92,92,100,100",
+                        "endOffsets": "3410,3510,3604,3700,3793,3886,3987,17487"
                     }
                 }
             ]

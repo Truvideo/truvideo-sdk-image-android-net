@@ -6,5 +6,7 @@
     <string name="ic_flip_24_vertically">Отразить по вертикали</string>
     <string name="ic_rotate_left_24">Повернуть налево</string>
     <string name="ic_rotate_right_24">Повернуть направо</string>
+    <string name="pick_image_camera">Камера</string>
     <string name="pick_image_chooser_title">Выбрать источник</string>
+    <string name="pick_image_gallery">Галерея</string>
 </resources>

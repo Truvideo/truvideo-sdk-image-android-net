@@ -194,7 +194,9 @@
     <string msgid="542007171693138492" name="navigation_menu">"Menu nawigacyjne"</string>
     <string msgid="6610465462668679431" name="not_selected">"Nie wybrano"</string>
     <string name="password_toggle_content_description">Pokaż hasło</string>
+    <string name="pick_image_camera">Aparat</string>
     <string name="pick_image_chooser_title">Wybierz źródło</string>
+    <string name="pick_image_gallery">Galeria</string>
     <string msgid="5941395253238309765" name="range_end">"Koniec zakresu"</string>
     <string msgid="7097486360902471446" name="range_start">"Początek zakresu"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"Szukaj"</string>

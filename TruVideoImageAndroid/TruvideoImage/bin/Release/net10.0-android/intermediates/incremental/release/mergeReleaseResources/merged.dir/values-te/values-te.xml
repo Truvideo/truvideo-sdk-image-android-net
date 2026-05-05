@@ -49,12 +49,18 @@
     <string name="clear_text_end_icon_content_description">రాసినదాన్ని తీసివేయండి</string>
     <string msgid="406453423630273620" name="close_drawer">"నావిగేషన్ మెనూను మూసివేయండి"</string>
     <string msgid="7573152094250666567" name="close_sheet">"షీట్‌ను మూసివేయండి"</string>
+    <string name="crop_image_menu_crop">చిత్రాన్ని కత్తిరించండి</string>
     <string msgid="8038256446254964252" name="default_error_message">"ఇన్‌పుట్ చెల్లదు"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"పాప్-అప్ విండో"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"డ్రాప్‌డౌన్ మెనూ"</string>
     <string name="error_a11y_label">ఎర్రర్: చెల్లదు</string>
     <string name="error_icon_content_description">ఎర్రర్</string>
     <string name="exposed_dropdown_menu_content_description">డ్రాప్‌డౌన్ మెనూను చూపు</string>
+    <string name="ic_flip_24">ఫ్లిప్</string>
+    <string name="ic_flip_24_horizontally">క్షితిజ సమాంతరంగా ఫ్లిప్</string>
+    <string name="ic_flip_24_vertically">నిలువుగా ఫ్లిప్</string>
+    <string name="ic_rotate_left_24">అపసవ్య దిశలో తిప్పండి</string>
+    <string name="ic_rotate_right_24">తిప్పండి</string>
     <string name="icon_content_description">డైలాగ్ చిహ్నం</string>
     <string msgid="6827826412747255547" name="in_progress">"ప్రోగ్రెస్‌లో ఉంది"</string>
     <string msgid="7933458017204019916" name="indeterminate">"పాక్షికంగా ఎంచుకోబడింది"</string>
@@ -186,6 +192,9 @@
     <string msgid="542007171693138492" name="navigation_menu">"నావిగేషన్ మెనూ"</string>
     <string msgid="6610465462668679431" name="not_selected">"ఎంచుకోబడలేదు"</string>
     <string name="password_toggle_content_description">పాస్‌వర్డ్‌ను చూపు</string>
+    <string name="pick_image_camera">కెమెరా</string>
+    <string name="pick_image_chooser_title">మూలాన్ని ఎంచుకోండి</string>
+    <string name="pick_image_gallery">గ్యాలరీ</string>
     <string msgid="5941395253238309765" name="range_end">"పరిధి ముగిసింది"</string>
     <string msgid="7097486360902471446" name="range_start">"పరిధి ప్రారంభమయింది"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"సెర్చ్"</string>

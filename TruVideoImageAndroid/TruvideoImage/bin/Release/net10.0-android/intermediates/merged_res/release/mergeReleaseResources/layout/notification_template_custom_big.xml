@@ -22,7 +22,7 @@
     <include layout="@layout/notification_template_icon_group"
         android:layout_width="@dimen/notification_large_icon_width"
         android:layout_height="@dimen/notification_large_icon_height"
-    />
+        />
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -67,7 +67,7 @@
                     android:layout_marginTop="20dp"
                     android:layout_gravity="end|bottom"
                     android:singleLine="true"
-                />
+                    />
             </FrameLayout>
         </LinearLayout>
         <ImageView
@@ -83,7 +83,7 @@
             android:layout_marginStart="-8dp"
             android:orientation="horizontal"
             android:visibility="gone"
-        >
+            >
             <!-- actions will be added here -->
         </LinearLayout>
     </LinearLayout>
