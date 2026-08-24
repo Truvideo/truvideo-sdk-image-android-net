@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Ndaje me"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Ndaje me <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Palos"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Plotësimi automatik"</string>
     <string msgid="389117264260014992" name="autofill">"Plotësimi automatik"</string>
     <string name="bottomsheet_action_collapse">Palos fletën e poshtme</string>
     <string name="bottomsheet_action_expand">Zgjero fletën e poshtme</string>

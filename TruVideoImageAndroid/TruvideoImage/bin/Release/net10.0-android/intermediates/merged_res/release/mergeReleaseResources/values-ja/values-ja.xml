@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"共有"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"<ns1:g id="APPLICATION_NAME">%s</ns1:g>と共有"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"折りたたむ"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"自動入力"</string>
     <string msgid="389117264260014992" name="autofill">"自動入力"</string>
     <string name="bottomsheet_action_collapse">ボトムシートを閉じる</string>
     <string name="bottomsheet_action_expand">ボトムシートを開く</string>
@@ -49,18 +50,12 @@
     <string name="clear_text_end_icon_content_description">テキストを消去</string>
     <string msgid="406453423630273620" name="close_drawer">"ナビゲーションメニューを閉じる"</string>
     <string msgid="7573152094250666567" name="close_sheet">"シートを閉じる"</string>
-    <string name="crop_image_menu_crop">切り取り</string>
     <string msgid="8038256446254964252" name="default_error_message">"入力値が無効です"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"ポップアップウィンドウ"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"プルダウン メニュー"</string>
     <string name="error_a11y_label">エラー: 無効</string>
     <string name="error_icon_content_description">エラー</string>
     <string name="exposed_dropdown_menu_content_description">プルダウン メニューを表示</string>
-    <string name="ic_flip_24">反転</string>
-    <string name="ic_flip_24_horizontally">左右反転</string>
-    <string name="ic_flip_24_vertically">上下反転</string>
-    <string name="ic_rotate_left_24">左回転</string>
-    <string name="ic_rotate_right_24">右回転</string>
     <string name="icon_content_description">ダイアログ アイコン</string>
     <string msgid="6827826412747255547" name="in_progress">"処理しています"</string>
     <string msgid="7933458017204019916" name="indeterminate">"一部 ON"</string>
@@ -192,9 +187,6 @@
     <string msgid="542007171693138492" name="navigation_menu">"ナビゲーションメニュー"</string>
     <string msgid="6610465462668679431" name="not_selected">"未選択"</string>
     <string name="password_toggle_content_description">パスワードを表示</string>
-    <string name="pick_image_camera">撮影</string>
-    <string name="pick_image_chooser_title">画像を選択</string>
-    <string name="pick_image_gallery">アルバム</string>
     <string msgid="5941395253238309765" name="range_end">"範囲の末尾"</string>
     <string msgid="7097486360902471446" name="range_start">"範囲の先頭"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"検索"</string>

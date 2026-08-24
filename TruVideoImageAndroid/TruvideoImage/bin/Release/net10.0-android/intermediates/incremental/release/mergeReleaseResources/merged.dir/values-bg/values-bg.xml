@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Споделяне със:"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Споделяне със: <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Свиване"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Автоматично попълване"</string>
     <string msgid="389117264260014992" name="autofill">"Автоматично попълване"</string>
     <string name="bottomsheet_action_collapse">Свиване на долния лист</string>
     <string name="bottomsheet_action_expand">Разгъване на долния лист</string>

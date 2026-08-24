@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <Version>2.0.0</Version>
+        <Version>2.0.2</Version>
         <TargetFramework>net10.0-android</TargetFramework>
         <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
         <Nullable>enable</Nullable>
@@ -29,7 +29,7 @@
     <!-- Android AAR/JAR references -->
     <ItemGroup Condition="$(TargetFramework.Contains('android'))">
         <!-- TruVideo Image SDK AAR -->
-        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\truvideo-sdk-android-image-79.1.7.aar">
+        <AndroidLibrary Include="..\TruVideoImageAndroid/TruvideoImage/libs\sdk-image-1.0.5.aar">
             <Bind>false</Bind>
             <Visible>false</Visible>
         </AndroidLibrary>

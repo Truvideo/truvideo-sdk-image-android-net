@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Bagikan dengan"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Bagikan dengan <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Ciutkan"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Isi otomatis"</string>
     <string msgid="389117264260014992" name="autofill">"Isi otomatis"</string>
     <string name="bottomsheet_action_collapse">Menciutkan sheet bawah</string>
     <string name="bottomsheet_action_expand">Meluaskan sheet bawah</string>
@@ -49,18 +50,12 @@
     <string name="clear_text_end_icon_content_description">Menghapus teks</string>
     <string msgid="406453423630273620" name="close_drawer">"Tutup menu navigasi"</string>
     <string msgid="7573152094250666567" name="close_sheet">"Tutup sheet"</string>
-    <string name="crop_image_menu_crop">Potong</string>
     <string msgid="8038256446254964252" name="default_error_message">"Input tidak valid"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"Jendela Pop-Up"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"Menu dropdown"</string>
     <string name="error_a11y_label">Error: tidak valid</string>
     <string name="error_icon_content_description">Error</string>
     <string name="exposed_dropdown_menu_content_description">Tampilkan menu dropdown</string>
-    <string name="ic_flip_24">Balik</string>
-    <string name="ic_flip_24_horizontally">Balik secara horizontal</string>
-    <string name="ic_flip_24_vertically">Balik secara vertikal</string>
-    <string name="ic_rotate_left_24">Putar berlawanan arah jarum jam</string>
-    <string name="ic_rotate_right_24">Putar</string>
     <string name="icon_content_description">Ikon Dialog</string>
     <string msgid="6827826412747255547" name="in_progress">"Dalam proses"</string>
     <string msgid="7933458017204019916" name="indeterminate">"Diperiksa sebagian"</string>
@@ -192,9 +187,6 @@
     <string msgid="542007171693138492" name="navigation_menu">"Menu navigasi"</string>
     <string msgid="6610465462668679431" name="not_selected">"Tidak dipilih"</string>
     <string name="password_toggle_content_description">Tampilkan sandi</string>
-    <string name="pick_image_camera">Kamera</string>
-    <string name="pick_image_chooser_title">Pilih sumber</string>
-    <string name="pick_image_gallery">Galeri</string>
     <string msgid="5941395253238309765" name="range_end">"Rentang akhir"</string>
     <string msgid="7097486360902471446" name="range_start">"Rentang awal"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"Telusuri"</string>

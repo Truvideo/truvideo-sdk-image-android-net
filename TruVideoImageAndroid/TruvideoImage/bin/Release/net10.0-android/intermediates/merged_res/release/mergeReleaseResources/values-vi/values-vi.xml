@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Chia sẻ với"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Chia sẻ với <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Thu gọn"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Tự động điền"</string>
     <string msgid="389117264260014992" name="autofill">"Tự động điền"</string>
     <string name="bottomsheet_action_collapse">Thu gọn bảng dưới cùng</string>
     <string name="bottomsheet_action_expand">Mở rộng bảng dưới cùng</string>
@@ -49,18 +50,12 @@
     <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
     <string msgid="406453423630273620" name="close_drawer">"Đóng trình đơn điều hướng"</string>
     <string msgid="7573152094250666567" name="close_sheet">"Đóng trang tính"</string>
-    <string name="crop_image_menu_crop">Cắt</string>
     <string msgid="8038256446254964252" name="default_error_message">"Giá trị nhập không hợp lệ"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"Cửa sổ bật lên"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"Trình đơn thả xuống"</string>
     <string name="error_a11y_label">Lỗi: không hợp lệ</string>
     <string name="error_icon_content_description">Lỗi</string>
     <string name="exposed_dropdown_menu_content_description">Hiển thị menu thả xuống</string>
-    <string name="ic_flip_24">Lật</string>
-    <string name="ic_flip_24_horizontally">Lật theo chiều ngang</string>
-    <string name="ic_flip_24_vertically">Lật theo chiều dọc</string>
-    <string name="ic_rotate_left_24">Xoay theo chiều kim đồng hồ</string>
-    <string name="ic_rotate_right_24">Xoay</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
     <string msgid="6827826412747255547" name="in_progress">"Đang thực hiện"</string>
     <string msgid="7933458017204019916" name="indeterminate">"Đã kiểm tra một phần"</string>
@@ -192,9 +187,6 @@
     <string msgid="542007171693138492" name="navigation_menu">"Trình đơn điều hướng"</string>
     <string msgid="6610465462668679431" name="not_selected">"Chưa chọn"</string>
     <string name="password_toggle_content_description">Hiện mật khẩu</string>
-    <string name="pick_image_camera">Camera</string>
-    <string name="pick_image_chooser_title">Chọn nguồn</string>
-    <string name="pick_image_gallery">Thư viện</string>
     <string msgid="5941395253238309765" name="range_end">"Điểm kết thúc phạm vi"</string>
     <string msgid="7097486360902471446" name="range_start">"Điểm bắt đầu phạm vi"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"Tìm kiếm"</string>

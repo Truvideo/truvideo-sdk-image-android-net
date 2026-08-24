@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-release-56:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-56:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f3247f65c2b0f83f793c3b5a3ea20e5d/transformed/material-1.12.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f8681560fcc5681d922ecf6ad0f189d9/transformed/material-1.12.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -16,10 +16,10 @@
             ]
         },
         {
-            "outputFile": "com.truvideo.image.TruvideoImage-mergeReleaseResources-54:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "outputFile": "com.truvideo.image.TruvideoImage-release-58:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
             "map": [
                 {
-                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f3247f65c2b0f83f793c3b5a3ea20e5d/transformed/material-1.12.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+                    "source": "/Users/apple/.gradle/caches/8.10.2/transforms/f8681560fcc5681d922ecf6ad0f189d9/transformed/material-1.12.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

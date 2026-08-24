@@ -7,16 +7,18 @@ import android.util.Log
 import androidx.startup.AppInitializer
 import com.google.gson.Gson
 import com.truvideo.sdk.image.TruvideoSdkImage
-import com.truvideo.sdk.image.TruvideoSdkImageInitializer
+//import com.truvideo.sdk.image.initializer.TruvideoSdkImageInitializer
+
 import com.truvideo.sdk.image.interfaces.TruvideoSdkImageCallback
 import com.truvideo.sdk.image.model.TruvideoSdkImageCropInformation
 import com.truvideo.sdk.image.model.TruvideoSdkImageInformation
 import com.truvideo.sdk.image.model.TruvideoSdkImageOutputFormat
 import com.truvideo.sdk.image.model.TruvideoSdkImageRotation
+import com.truvideo.sdk.model.exceptions.TruvideoSdkException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import truvideo.sdk.common.exceptions.TruvideoSdkException
+
 import java.io.File
 import kotlin.onSuccess
 
@@ -25,7 +27,7 @@ class DotnetTruvideoImage {
     companion object {
         var mainCallback: ImageCallback? = null
 
-        @JvmStatic
+       /* @JvmStatic
         fun environment(callback: ImageCallback) {
             val environment = TruvideoSdkImage.environment
             callback.onSuccess("" + environment)
@@ -35,7 +37,7 @@ class DotnetTruvideoImage {
             val version = TruvideoSdkImage.version
             callback.onSuccess("" + version)
         }
-
+*/
         @JvmStatic
         fun getInfo(inputPath: String, callback: ImageCallback) {
             CoroutineScope(Dispatchers.Main).launch {
@@ -89,8 +91,8 @@ class DotnetTruvideoImage {
             imageCallback: ImageCallback
         ) {
             CoroutineScope(Dispatchers.Main).launch {
-                AppInitializer.getInstance(context.applicationContext)
-                    .initializeComponent(TruvideoSdkImageInitializer::class.java)
+               /* AppInitializer.getInstance(context.applicationContext)
+                    .initializeComponent(TruvideoSdkImageInitializer::class.java)*/
                 mainCallback = imageCallback
                 val intent = Intent(context.applicationContext, ImageActivity::class.java).apply {
                     flags = Intent.FLAG_ACTIVITY_NEW_TASK

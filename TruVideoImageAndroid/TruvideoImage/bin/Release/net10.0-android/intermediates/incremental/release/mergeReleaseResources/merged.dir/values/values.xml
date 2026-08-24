@@ -8,6 +8,7 @@
         <enum name="constraint" value="4"/>
     </attr>
     <attr format="reference" name="animateRelativeTo"/>
+    <attr format="color" name="animationBackgroundColor"/>
     <attr format="reference" name="appBarLayoutStyle"/>
     <attr format="enum" name="arcMode">
         <enum name="startVertical" value="0"/>
@@ -150,6 +151,28 @@
     <attr format="reference" name="extendedFloatingActionButtonStyle"/>
     <attr format="reference" name="extendedFloatingActionButtonSurfaceStyle"/>
     <attr format="reference" name="extendedFloatingActionButtonTertiaryStyle"/>
+    <attr format="enum" name="finishPrimaryWithPlaceholder">
+        
+        <enum name="always" value="1"/>
+        
+        <enum name="adjacent" value="2"/>
+    </attr>
+    <attr format="enum" name="finishPrimaryWithSecondary">
+        
+        <enum name="never" value="0"/>
+        
+        <enum name="always" value="1"/>
+        
+        <enum name="adjacent" value="2"/>
+    </attr>
+    <attr format="enum" name="finishSecondaryWithPrimary">
+        
+        <enum name="never" value="0"/>
+        
+        <enum name="always" value="1"/>
+        
+        <enum name="adjacent" value="2"/>
+    </attr>
     <attr format="reference" name="floatingActionButtonLargePrimaryStyle"/>
     <attr format="reference" name="floatingActionButtonLargeSecondaryStyle"/>
     <attr format="reference" name="floatingActionButtonLargeStyle"/>
@@ -530,11 +553,58 @@
     <attr format="boolean" name="singleSelection"/>
     <attr format="float" name="sizePercent"/>
     <attr format="reference" name="sliderStyle"/>
+    <attr format="enum" name="splitChangeAnimation">
+        
+        <enum name="systemDefault" value="0"/>
+        
+        <enum name="jumpCut" value="1"/>
+    </attr>
+    <attr format="enum" name="splitCloseAnimation">
+        
+        <enum name="systemDefault" value="0"/>
+        
+        <enum name="jumpCut" value="1"/>
+    </attr>
+    <attr format="enum" name="splitLayoutDirection">
+        
+        <enum name="locale" value="0"/>
+        
+        <enum name="ltr" value="1"/>
+        
+        <enum name="rtl" value="2"/>
+        
+        <enum name="topToBottom" value="3"/>
+        
+        <enum name="bottomToTop" value="4"/>
+    </attr>
+    <attr format="float" name="splitMaxAspectRatioInLandscape">
+        
+        <enum name="alwaysAllow" value="0"/>
+        
+        <enum name="alwaysDisallow" value="-1"/>
+    </attr>
+    <attr format="float" name="splitMaxAspectRatioInPortrait">
+        
+        <enum name="alwaysAllow" value="0"/>
+        
+        <enum name="alwaysDisallow" value="-1"/>
+    </attr>
+    <attr format="integer" name="splitMinHeightDp"/>
+    <attr format="integer" name="splitMinSmallestWidthDp"/>
+    <attr format="integer" name="splitMinWidthDp"/>
+    <attr format="enum" name="splitOpenAnimation">
+        
+        <enum name="systemDefault" value="0"/>
+        
+        <enum name="jumpCut" value="1"/>
+    </attr>
+    <attr format="float" name="splitRatio"/>
     <attr format="boolean" name="state_with_icon"/>
     <attr format="color" name="strokeColor"/>
     <attr format="dimension" name="strokeWidth"/>
     <attr format="reference" name="tabSecondaryStyle"/>
     <attr format="reference" name="tabStyle"/>
+    <attr format="string" name="tag"/>
     <attr format="reference" name="targetId"/>
     <attr format="reference" name="textAppearanceBody1"/>
     <attr format="reference" name="textAppearanceBody2"/>
@@ -1812,13 +1882,15 @@
     <item name="action_bar_spinner" type="id"/>
     <item name="action_menu_divider" type="id"/>
     <item name="action_menu_presenter" type="id"/>
+    <item name="androidx_compose_ui_view_compose_view_context" type="id"/>
     <item name="androidx_compose_ui_view_composition_context" type="id"/>
+    <item name="androidx_window_activity_scope" type="id"/>
+    <item name="auto_clear_focus_behavior_tag" type="id"/>
     <item name="compose_view_saveable_id_tag" type="id"/>
     <item name="consume_window_insets_tag" type="id"/>
     <item name="fragment_container_view_tag" type="id"/>
     <item name="ghost_view" type="id"/>
     <item name="ghost_view_holder" type="id"/>
-    <item name="glide_custom_view_target_tag" type="id"/>
     <item name="hide_graphics_layer_in_inspector_tag" type="id"/>
     <item name="hide_in_inspector_tag" type="id"/>
     <item name="home" type="id"/>
@@ -2000,6 +2072,7 @@
     <string name="abc_shareactionprovider_share_with">Share with</string>
     <string name="abc_shareactionprovider_share_with_application">Share with <ns2:g example="Mail" id="application_name">%s</ns2:g></string>
     <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="androidx_compose_ui_autofill">Autofill</string>
     <string name="androidx_startup" translatable="false">androidx.startup</string>
     <string name="app_name">truvideoModule</string>
     <string name="appbar_scrolling_view_behavior" translatable="false">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
@@ -2023,7 +2096,6 @@
     <string name="clear_text_end_icon_content_description">Clear text</string>
     <string name="close_drawer">"Close navigation menu"</string>
     <string name="close_sheet">"Close sheet"</string>
-    <string name="crop_image_menu_crop">Crop</string>
     <string name="default_error_message">"Invalid input"</string>
     <string name="default_popup_window_title" ns1:ignore="ExtraTranslation">"Pop-Up Window"</string>
     <string name="dropdown_menu">"Dropdown menu"</string>
@@ -2035,11 +2107,6 @@
     <string name="fab_transformation_scrim_behavior" translatable="false">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
     <string name="fab_transformation_sheet_behavior" translatable="false">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
     <string name="hide_bottom_view_on_scroll_behavior" translatable="false">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
-    <string name="ic_flip_24">Flip</string>
-    <string name="ic_flip_24_horizontally">Flip horizontally</string>
-    <string name="ic_flip_24_vertically">Flip vertically</string>
-    <string name="ic_rotate_left_24">Rotate counter clockwise</string>
-    <string name="ic_rotate_right_24">Rotate</string>
     <string description="Content description for an icon that appears in the title area of a dialog" name="icon_content_description">Dialog Icon</string>
     <string name="in_progress">In progress</string>
     <string name="indeterminate">Partially checked</string>
@@ -2222,14 +2289,12 @@
     <string description="Button text to indicate that the widget will save the user&apos;s selection [CHAR_LIMIT=16]" name="mtrl_timepicker_confirm">OK</string>
     <string name="navigation_menu">"Navigation menu"</string>
     <string name="not_selected">Not selected</string>
+    <string name="package_name">mobile_client</string>
     <string name="password_toggle_content_description">Show password</string>
     <string name="path_password_eye" translatable="false">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
     <string name="path_password_eye_mask_strike_through" translatable="false">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
     <string name="path_password_eye_mask_visible" translatable="false">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
     <string name="path_password_strike_through" translatable="false">M3.27,4.27 L19.74,20.74</string>
-    <string name="pick_image_camera">Camera</string>
-    <string name="pick_image_chooser_title">Select source</string>
-    <string name="pick_image_gallery">Gallery</string>
     <string name="range_end">"Range end"</string>
     <string name="range_start">"Range start"</string>
     <string name="search_menu_title">Search</string>
@@ -2241,6 +2306,7 @@
     <string name="selected">Selected</string>
     <string description="Title of the side sheet&apos;s accessibility pane that is spoken by TalkBack when the side sheet appears on screen. [CHAR_LIMIT=NONE]" name="side_sheet_accessibility_pane_title">Side Sheet</string>
     <string name="side_sheet_behavior" translatable="false">com.google.android.material.sidesheet.SideSheetBehavior</string>
+    <string name="sign_in_failure_message_format">Sign-in with %1$s failed.\n%2$s</string>
     <string name="snackbar_pane_title">Alert</string>
     <string name="state_empty">Empty</string>
     <string name="state_off">Off</string>
@@ -6689,7 +6755,8 @@
         <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
         
     </style>
-    <style name="Theme.Truvideosdkandroidcomponents" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Theme.TruVideoSDKImage" parent="android:Theme.DeviceDefault.NoActionBar"/>
+    <style name="Theme.TruVideoSDKImage.Dialog" parent="android:Theme.DeviceDefault.Dialog.Alert"/>
     <style name="ThemeOverlay.AppCompat" parent="Base.ThemeOverlay.AppCompat"/>
     <style name="ThemeOverlay.AppCompat.ActionBar" parent="Base.ThemeOverlay.AppCompat.ActionBar"/>
     <style name="ThemeOverlay.AppCompat.Dark" parent="Base.ThemeOverlay.AppCompat.Dark"/>
@@ -9506,6 +9573,17 @@
         
         <attr format="reference" name="expandActivityOverflowButtonDrawable"/>
     </declare-styleable>
+    <declare-styleable name="ActivityFilter">
+        
+        <attr format="string" name="activityName"/>
+        
+        <attr format="string" name="activityAction"/>
+    </declare-styleable>
+    <declare-styleable name="ActivityRule">
+        
+        <attr format="boolean" name="alwaysExpand"/>
+        <attr name="tag"/>
+    </declare-styleable>
     <declare-styleable name="AlertDialog">
         <attr name="android:layout"/>
         <attr format="reference" name="buttonPanelSideLayout"/>
@@ -11452,65 +11530,6 @@
             <flag name="all" value="0x77"/>
         </attr>
     </declare-styleable>
-    <declare-styleable name="CropImageView">
-    <attr name="cropGuidelines">
-      <enum name="off" value="0"/>
-      <enum name="onTouch" value="1"/>
-      <enum name="on" value="2"/>
-    </attr>
-    <attr name="cropScaleType">
-      <enum name="fitCenter" value="0"/>
-      <enum name="center" value="1"/>
-      <enum name="centerCrop" value="2"/>
-      <enum name="centerInside" value="3"/>
-    </attr>
-    <attr name="cropShape">
-      <enum name="rectangle" value="0"/>
-      <enum name="oval" value="1"/>
-      <enum name="rectangleVerticalOnly" value="2"/>
-      <enum name="rectangleHorizontalOnly" value="3"/>
-    </attr>
-    <attr name="cornerShape">
-      <enum name="rectangle" value="0"/>
-      <enum name="oval" value="1"/>
-    </attr>
-    <attr format="boolean" name="cropAutoZoomEnabled"/>
-    <attr format="integer" name="cropMaxZoom"/>
-    <attr format="boolean" name="cropMultiTouchEnabled"/>
-    <attr format="boolean" name="cropCenterMoveEnabled"/>
-    <attr format="boolean" name="cropFixAspectRatio"/>
-    <attr format="integer" name="cropAspectRatioX"/>
-    <attr format="integer" name="cropAspectRatioY"/>
-    <attr format="float" name="cropInitialCropWindowPaddingRatio"/>
-    <attr format="dimension" name="cropBorderLineThickness"/>
-    <attr format="color" name="cropBorderLineColor"/>
-    <attr format="dimension" name="cropBorderCornerThickness"/>
-    <attr format="dimension" name="cropBorderCornerOffset"/>
-    <attr format="dimension" name="cropBorderCornerLength"/>
-    <attr format="color" name="cropBorderCornerColor"/>
-    <attr format="dimension" name="cropGuidelinesThickness"/>
-    <attr format="color" name="cropGuidelinesColor"/>
-    <attr format="color" name="cropBackgroundColor"/>
-    <attr format="dimension" name="cropSnapRadius"/>
-    <attr format="dimension" name="cropTouchRadius"/>
-    <attr format="boolean" name="cropSaveBitmapToInstanceState"/>
-    <attr format="boolean" name="cropShowCropOverlay"/>
-    <attr format="boolean" name="cropShowProgressBar"/>
-    <attr format="dimension" name="cropMinCropWindowWidth"/>
-    <attr format="dimension" name="cropMinCropWindowHeight"/>
-    <attr format="float" name="cropMinCropResultWidthPX"/>
-    <attr format="float" name="cropMinCropResultHeightPX"/>
-    <attr format="float" name="cropMaxCropResultWidthPX"/>
-    <attr format="float" name="cropMaxCropResultHeightPX"/>
-    <attr format="boolean" name="cropFlipHorizontally"/>
-    <attr format="boolean" name="cropFlipVertically"/>
-    <attr format="color" name="cropCornerCircleFillColor"/>
-    <attr format="dimension" name="cropCornerRadius"/>
-    <attr format="float" name="cropperLabelTextSize"/>
-    <attr format="color" name="cropperLabelTextColor"/>
-    <attr format="string" name="cropperLabelText"/>
-    <attr format="boolean" name="cropShowLabel"/>
-  </declare-styleable>
     <declare-styleable name="CustomAttribute">
         <attr format="string" name="attributeName"/>
         <attr format="string" name="methodName"/>
@@ -11523,6 +11542,25 @@
         <attr format="dimension" name="customPixelDimension"/>
         <attr format="boolean" name="customBoolean"/>
         <attr format="reference" name="customReference"/>
+    </declare-styleable>
+    <declare-styleable name="DividerAttributes">
+        
+        <attr format="enum" name="embeddingDividerType">
+            <!-- Fixed divider type. -->
+            <enum name="fixed" value="0"/>
+            <!-- Draggable divider type. -->
+            <enum name="draggable" value="1"/>
+        </attr>
+        
+        <attr format="integer" name="embeddingDividerWidthDp"/>
+        
+        <attr format="color|reference" name="embeddingDividerColor"/>
+        
+        <attr format="float" name="dragRangeMinRatio"/>
+        
+        <attr format="float" name="dragRangeMaxRatio"/>
+        
+        <attr format="boolean" name="isDraggingToFullscreenAllowed"/>
     </declare-styleable>
     <declare-styleable name="DrawerArrowToggle">
         
@@ -13053,6 +13091,13 @@
     <attr format="reference" name="coplanarSiblingViewId"/>
 
   </declare-styleable>
+    <declare-styleable name="SignInButton">
+         <attr format="string" name="text"/>
+         <attr format="enum" name="button_style">
+             <enum name="large" value="0"/>
+             <enum name="small" value="1"/>
+         </attr>
+     </declare-styleable>
     <declare-styleable name="Slider">
     <attr name="android:value"/>
     <attr name="android:valueFrom"/>
@@ -13163,6 +13208,51 @@
         <attr name="android:dropDownWidth"/>
         
         <attr name="android:entries"/>
+    </declare-styleable>
+    <declare-styleable name="SplitPairFilter">
+        
+        <attr format="string" name="primaryActivityName"/>
+        
+        <attr format="string" name="secondaryActivityName"/>
+        
+        <attr format="string" name="secondaryActivityAction"/>
+    </declare-styleable>
+    <declare-styleable name="SplitPairRule">
+        
+        <attr format="boolean" name="clearTop"/>
+        <attr name="finishPrimaryWithSecondary"/>
+        <attr name="finishSecondaryWithPrimary"/>
+        <attr name="splitRatio"/>
+        <attr name="splitMinWidthDp"/>
+        <attr name="splitMinHeightDp"/>
+        <attr name="splitMinSmallestWidthDp"/>
+        <attr name="splitMaxAspectRatioInPortrait"/>
+        <attr name="splitMaxAspectRatioInLandscape"/>
+        <attr name="splitLayoutDirection"/>
+        <attr name="tag"/>
+        <attr name="animationBackgroundColor"/>
+        <attr name="splitOpenAnimation"/>
+        <attr name="splitCloseAnimation"/>
+        <attr name="splitChangeAnimation"/>
+    </declare-styleable>
+    <declare-styleable name="SplitPlaceholderRule">
+        
+        <attr format="string" name="placeholderActivityName"/>
+        
+        <attr format="boolean" name="stickyPlaceholder"/>
+        <attr name="finishPrimaryWithPlaceholder"/>
+        <attr name="splitRatio"/>
+        <attr name="splitMinWidthDp"/>
+        <attr name="splitMinHeightDp"/>
+        <attr name="splitMinSmallestWidthDp"/>
+        <attr name="splitMaxAspectRatioInPortrait"/>
+        <attr name="splitMaxAspectRatioInLandscape"/>
+        <attr name="splitLayoutDirection"/>
+        <attr name="tag"/>
+        <attr name="animationBackgroundColor"/>
+        <attr name="splitOpenAnimation"/>
+        <attr name="splitCloseAnimation"/>
+        <attr name="splitChangeAnimation"/>
     </declare-styleable>
     <declare-styleable name="State">
         <attr name="android:id"/>

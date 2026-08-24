@@ -31,6 +31,7 @@
     <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Jaga:"</string>
     <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Jagamine rakendusega <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
     <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Ahendamine"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Automaattäide"</string>
     <string msgid="389117264260014992" name="autofill">"Automaattäide"</string>
     <string name="bottomsheet_action_collapse">Alumise lehe ahendamine</string>
     <string name="bottomsheet_action_expand">Alumise lehe laiendamine</string>
@@ -49,18 +50,12 @@
     <string name="clear_text_end_icon_content_description">Kustuta tekst</string>
     <string msgid="406453423630273620" name="close_drawer">"Sule navigeerimismenüü"</string>
     <string msgid="7573152094250666567" name="close_sheet">"Sule leht"</string>
-    <string name="crop_image_menu_crop">Lõika</string>
     <string msgid="8038256446254964252" name="default_error_message">"Sobimatu sisend"</string>
     <string msgid="6312721426453364202" name="default_popup_window_title">"Hüpikaken"</string>
     <string msgid="1890207353314751437" name="dropdown_menu">"Rippmenüü"</string>
     <string name="error_a11y_label">Viga: sobimatu</string>
     <string name="error_icon_content_description">Viga</string>
     <string name="exposed_dropdown_menu_content_description">Kuva rippmenüü</string>
-    <string name="ic_flip_24">Pööra ümber</string>
-    <string name="ic_flip_24_horizontally">Peegelda horisontaalselt</string>
-    <string name="ic_flip_24_vertically">Peegelda vertikaalselt</string>
-    <string name="ic_rotate_left_24">Pööra vastupäeva</string>
-    <string name="ic_rotate_right_24">Pööra</string>
     <string name="icon_content_description">Dialoogi ikoon</string>
     <string msgid="6827826412747255547" name="in_progress">"Pooleli"</string>
     <string msgid="7933458017204019916" name="indeterminate">"Osaliselt märgitud"</string>
@@ -192,9 +187,6 @@
     <string msgid="542007171693138492" name="navigation_menu">"Navigeerimismenüü"</string>
     <string msgid="6610465462668679431" name="not_selected">"Pole valitud"</string>
     <string name="password_toggle_content_description">Parooli kuvamine</string>
-    <string name="pick_image_camera">Kaamera</string>
-    <string name="pick_image_chooser_title">Valige allikas</string>
-    <string name="pick_image_gallery">Galeriis</string>
     <string msgid="5941395253238309765" name="range_end">"Vahemiku lõpp"</string>
     <string msgid="7097486360902471446" name="range_start">"Vahemiku algus"</string>
     <string msgid="6264217191555673260" name="search_menu_title">"Otsing"</string>
